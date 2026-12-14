@@ -116,7 +116,7 @@ footer p{margin:6px 0}
     <img class="logo" src="logo.png" alt="石門中學香港校友會會徽">
     <div>
       <h1>石門中學香港校友會 <span class="hd">· 群內招聘資訊彙編</span></h1>
-      <div class="sub">整理自「5. 石門中學香港校友會大家庭」微信群公開招募訊息 · 覆蓋 2025-09-09 至 2026-11-22</div>
+      <div class="sub">整理自「5. 石門中學香港校友會大家庭」微信群公開招募訊息 · 覆蓋 2025-09-09 至 2026-12-11</div>
     </div>
   </div>
   <div class="stats">
@@ -450,6 +450,20 @@ const JOBS = [
  reqs:["土木工程或相關專業（結構、土力等）學士或碩士學位","良好個人效率與時間管理；英語及粵語書寫口語流利，普通話為加分項","能讀圖、肯親手計算，用過至少一種分析軟件（AutoCAD、Revit、PLAXIS、Slope-W 等）","可在香港合法工作，本地居民及 IANG 簽證畢業生均歡迎"],
  contact:"電郵附履歷、成績單及一頁工程習作筆記至：<a href='#'>（招聘聯絡電郵見原公告）</a>"
 },
+{
+ date:"2026-11-27", cat:"科技 · 智能硬件", type:"實習", ind:"資訊科技與電訊", sector:"智能硬件與消費電子",
+ title:"海外市場實習生（非校招崗）", co:"AI 智能穿戴公司（未具名）", loc:"深圳南山科技園",
+ duties:["協助推進產品上市及日常市場項目，整理項目計劃、跟蹤關鍵節點並同步進展與問題","維護營銷樣機台賬，協調達人、媒體、拍攝及展會等場景的樣機使用與寄送追蹤回收","協助跟進視頻、平面、包裝及展會等營銷物料的製作與審核，做好版本管理與文件歸檔","協助市場團隊與產品、研發、設計等部門溝通，整理會議紀要並跟進待辦事項落實"],
+ reqs:["本科及以上學歷在校生（非應屆生），市場營銷、傳播、廣告、管理等相關專業優先","對市場營銷及項目管理感興趣，有相關實習、校園活動或項目執行經驗者優先","具良好溝通協調與時間管理能力，工作細致主動、有責任心，能及時反饋並持續跟進","熟悉飛書、Excel 等辦公及協作工具；對消費電子、智能硬件或全球化品牌感興趣者優先"],
+ contact:"實習待遇 400 元／天，最少實習 3 個月、每周 3 天以上；履歷投遞至 <a href='#'>（招聘聯絡電郵見原公告）</a>"
+},
+{
+ date:"2026-12-04", cat:"金融 · 資產管理", type:"全職", ind:"金融服務", sector:"資產管理與基金",
+ title:"Operation Analyst（SFC 1/2/4/5/9 號牌持牌公司）", co:"SINOIF ASSET MANAGEMENT LIMITED", loc:"未註明",
+ duties:["執行日常及月度交易結算（虛擬資產、資金劃轉、損益計算、費用核對），與財務及風險團隊核對差異","監控客戶保證金水平並按需觸發 MARGIN CALL／強制平倉；分發結算報告及其他監管文件予客戶","協助優化結算系統與流程以提升自動化；參與新產品或系統升級項目並協助 UAT","開曼／香港基金、管理帳戶及投資帳戶之設立、申購流程、月度估值與報告維護、營銷材料準備"],
+ reqs:["學士或以上學歷，數學、會計、經濟、金融等專業優先","具良好溝通、團隊協作及邏輯分析能力，能有效處理多項任務，結算作業準確高效","熟練 MS Office，懂其他統計或編程軟件者優先","0–1 年相關經驗、能快速到崗者優先；應屆畢業生及 IANG 簽證持有人歡迎"],
+ contact:"請將 CV 及期望薪酬經校友會人力資源部轉交，<a href='#'>（招聘聯絡方式見原公告）</a>"
+},
 
 ];
 
@@ -476,7 +490,7 @@ document.getElementById('s-total').textContent=JOBS.length;
 document.getElementById('s-latest').textContent=JOBS.map(j=>j.date).sort().pop();
 const mix={};JOBS.forEach(j=>mix[j.type]=(mix[j.type]||0)+1);
 document.getElementById('s-mix').textContent=Object.entries(mix).map(([k,v])=>k+' '+v).join(' · ');
-document.getElementById('stamp').textContent='最後整理時間：2026-11-23 · 行業分類 v3';
+document.getElementById('stamp').textContent='最後整理時間：2026-12-14 · 行業分類 v3';
 
 cats.forEach(c=>{
   const b=document.createElement('div');
