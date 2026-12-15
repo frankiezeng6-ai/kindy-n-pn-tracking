@@ -116,7 +116,7 @@ footer p{margin:6px 0}
     <img class="logo" src="logo.png" alt="石門中學香港校友會會徽">
     <div>
       <h1>石門中學香港校友會 <span class="hd">· 群內招聘資訊彙編</span></h1>
-      <div class="sub">整理自「5. 石門中學香港校友會大家庭」微信群公開招募訊息 · 覆蓋 2025-09-09 至 2026-12-11</div>
+      <div class="sub">整理自「5. 石門中學香港校友會大家庭」微信群公開招募訊息 · 覆蓋 2025-09-09 至 2026-12-15</div>
     </div>
   </div>
   <div class="stats">
@@ -464,6 +464,34 @@ const JOBS = [
  reqs:["學士或以上學歷，數學、會計、經濟、金融等專業優先","具良好溝通、團隊協作及邏輯分析能力，能有效處理多項任務，結算作業準確高效","熟練 MS Office，懂其他統計或編程軟件者優先","0–1 年相關經驗、能快速到崗者優先；應屆畢業生及 IANG 簽證持有人歡迎"],
  contact:"請將 CV 及期望薪酬經校友會人力資源部轉交，<a href='#'>（招聘聯絡方式見原公告）</a>"
 },
+{
+ date:"2026-12-14", cat:"金融 · 證券", type:"校招", ind:"金融服務", sector:"證券與投行",
+ title:"校招培訓生（2027 屆應屆畢業生）", co:"信中證券", loc:"深圳",
+ duties:["投資研究、財富管理、證券客戶開發、金融產品銷售"],
+ reqs:["2026 年 7 月至 2027 年 7 月畢業的境內外應屆畢業生（以學位證／教育部留學服務中心認證的畢業時間為準）","不限專業；入職前須通過證券從業資格考試，具良好溝通與學習能力"],
+ contact:"固定薪酬＋提成＋團隊激勵＋年終獎；五險一金＋補充醫療險＋補充年金；添加微信請註明「2027 應屆校招、姓名、學校、意向工作地」，<a href='#'>（招聘聯絡方式見原公告）</a>"
+},
+{
+ date:"2026-12-14", cat:"金融 · 私募基金", type:"全職", ind:"金融服務", sector:"資產管理與基金",
+ title:"基金研究與資產配置研究員（金融科技方向，1–2 名）", co:"紅籌投資（深圳證券私募）", loc:"深圳",
+ duties:["從事基金研究與資產配置相關工作，要求兼具金融科技能力與資管行業認知基礎"],
+ reqs:["2 年以上相關資管或金融科技經驗","匹配有意者請發簡歷"],
+ contact:"<a href='#'>（招聘聯絡電郵見原公告）</a>"
+},
+{
+ date:"2026-12-15", cat:"金融 · 資本市場", type:"全職", ind:"金融服務", sector:"證券與投行",
+ title:"Vice President, Global Capital Markets", co:"未具名（Jobsdb 招聘連結）", loc:"香港上環（Sheung Wan）",
+ duties:["覆蓋香港及跨境上市公司的主要股東、董事及高級管理層，以及 pre-IPO 公司的股東"],
+ reqs:["詳見群內招聘連結"],
+ contact:"詳見群內連結"
+},
+{
+ date:"2026-12-15", cat:"金融 · 證券", type:"全職", ind:"金融服務", sector:"證券與投行",
+ title:"ECM SALES（可內部推薦至 ECM Director）", co:"華盛證券", loc:"未註明",
+ duties:["股權資本市場（ECM）銷售相關工作；可內部推薦，發展至 ECM Director"],
+ reqs:["詳見群內訊息"],
+ contact:"特邀校友內部推薦，<a href='#'>（招聘聯絡方式見原公告）</a>"
+},
 
 ];
 
@@ -490,7 +518,7 @@ document.getElementById('s-total').textContent=JOBS.length;
 document.getElementById('s-latest').textContent=JOBS.map(j=>j.date).sort().pop();
 const mix={};JOBS.forEach(j=>mix[j.type]=(mix[j.type]||0)+1);
 document.getElementById('s-mix').textContent=Object.entries(mix).map(([k,v])=>k+' '+v).join(' · ');
-document.getElementById('stamp').textContent='最後整理時間：2026-12-14 · 行業分類 v3';
+document.getElementById('stamp').textContent='最後整理時間：2026-12-15 · 行業分類 v3';
 
 cats.forEach(c=>{
   const b=document.createElement('div');
