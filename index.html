@@ -99,6 +99,35 @@
     .dlbadge.b-soon{background:var(--amber);color:#fff}
     .dlempty{padding:8px 10px;font-size:13px;color:var(--sub)}
 
+
+    /* ── 死線倒數卡（2026-10-02） ── */
+    .dlcard{border-left:4px solid var(--red)!important}
+    .dlrow{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;
+           margin:0 0 5px;background:var(--gray-bg);font-size:13.5px;line-height:1.45}
+    .dlrow.d-urg{background:var(--red-bg);border:1px solid #f5c6c6}
+    .dlrow.d-soon{background:var(--amber-bg);border:1px solid #f0dcb0}
+    .dlrow.d-past{opacity:.5}
+    .dlday{flex:0 0 62px;font-weight:700;text-align:center;font-size:13px}
+    .d-urg .dlday{color:var(--red)}
+    .d-soon .dlday{color:var(--amber)}
+    .dlday small{display:block;font-weight:400;font-size:11px;color:var(--sub)}
+    .dlbody{flex:1;min-width:0}
+    .dlbody b{font-size:13.5px}
+    .dlbody span{color:var(--sub);font-size:12.5px}
+    .dltag{flex:0 0 auto;font-size:11px;padding:2px 7px;border-radius:20px;
+           background:var(--card);border:1px solid var(--line);color:var(--sub)}
+    .d-urg .dltag{background:var(--red);color:#fff;border-color:var(--red)}
+    .d-soon .dltag{background:var(--amber);color:#fff;border-color:var(--amber)}
+    .dlbadge{display:inline-block;margin-top:3px;font-size:11px;padding:1px 7px;
+             border-radius:20px;background:var(--gray-bg);color:var(--sub)}
+    .dlbadge.b-urg{background:var(--red);color:#fff}
+    .dlbadge.b-soon{background:var(--amber);color:#fff}
+    .dlempty{padding:8px 10px;font-size:13px;color:var(--sub)}
+
+
+
+
+
   .memo-inp:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 2px var(--brand-bg)}
   .memo-inp:disabled{background:#f4f5f7;color:#a9b0be}
   .memo-inp::placeholder{color:#b0b6c2}
@@ -114,7 +143,7 @@
 <div class="wrap" data-page-node-id="MFN5gkyt2z9neknGDoK6OP">
 
   <h1 data-page-node-id="2Z3u0B1mrbW2Ww5INuiHIZ">幼稚園 N 班（2 歲班／PN）報名時間追蹤表</h1>
-  <div class="meta" data-page-node-id="d01x2I881reTq8FKOARP02">2027/28 學年（2027 年 9 月入學）· 資料最後核實：<b data-page-node-id="s0aFJyUvbxub8iO7AnFhlv">2026 年 12 月 11 日</b> · 每週自動追蹤更新</div>
+  <div class="meta" data-page-node-id="d01x2I881reTq8FKOARP02">2027/28 學年（2027 年 9 月入學）· 資料最後核實：<b data-page-node-id="s0aFJyUvbxub8iO7AnFhlv">2026 年 12 月 17 日</b> · 每週自動追蹤更新</div>
   <div data-page-node-id="sIGqpNmLLWlRdv6tJSRHjL">
     <span class="badge b-green" data-page-node-id="rsiRdD12EWdraBpDRuUsi7">現正接受報名</span>
     <span class="badge b-amber" data-page-node-id="FjJmi6trTvqWHHE1R2aonr">尚未公布／待官方確認</span>
@@ -126,13 +155,15 @@
   </div>
 
   <div class="card" style="border-color:var(--amber)" data-page-node-id="FTT3YIdjCzwYdq7K5HscyR">
-        <div class="card dlcard" id="dlcard">
+<p class="note" id="dlnote" style="margin:6px 0 0"></p>
+    </div>
+    <div class="card dlcard" id="dlcard">
       <h2><span class="no" style="background:var(--red-bg);color:var(--red)">⏰</span>死線倒數（未來 60 天）</h2>
       <div id="dlbox"><div class="dlempty">載入中…</div></div>
       <p class="note" id="dlnote" style="margin:6px 0 0"></p>
     </div>
 <h2 data-page-node-id="FTS9X2MODoSzVAnem0TJTF"><span class="no" style="background:var(--amber-bg);color:var(--amber)" data-page-node-id="H6WbouTFC35BTiYEFWI2lM">★</span>給 2025 年 1 月出生寶寶：現在能報名嗎？</h2>
-    <p style="margin:0 0 4px" data-page-node-id="mWWuq5nHFbUMWvIlToS3nq"><b data-page-node-id="VzRBpoMCWB4dtrtQkquKyt">結論：截至 2026-10-14，已有 <b style="color:var(--green)" data-page-node-id="4RECoY35HRNKmaHEyLHd0C">11 所</b> 開放 N 班／PN 班報名：約克（全年滾動）、德萃（8/10 起滾動）、啟思（第一輪至 10/31）、維多利亞 VEO（9/14 開放，12/14 17:00 截止）、<b style="color:var(--green)">迦南（官網確認 27/28 PN 已開放）</b>；以及靈糧堂秀德（9/4 起）、明慧太子、京斯敦、耀中、保良局蔡繼有、寶山等全年／滾動收生校。<b style="color:var(--red)">St. Catherine's 紅磡 PN 報名已於 9/29 截止，但影片面試提交死線 2027-01-10 17:00 迫近，須死盯</b>；<b style="color:var(--red)">蘇浙 KCS 兩歲班 N1 報名日只有 9/5 一天，已錯過</b>。</b></p>
+    <p style="margin:0 0 4px" data-page-node-id="mWWuq5nHFbUMWvIlToS3nq"><b data-page-node-id="VzRBpoMCWB4dtrtQkquKyt">結論：截至 2026-12-17，已有 <b style="color:var(--green)" data-page-node-id="4RECoY35HRNKmaHEyLHd0C">8 所</b> 開放 N 班／PN 班報名：約克（全年滾動）、德萃（8/10 起滾動、2027-28 NOW OPEN）、靈糧堂秀德、明慧太子、京斯敦、耀中、保良局蔡繼有、寶山等全年／滾動收生校。<b style="color:var(--green)">學之園 PN 已公布 2027/1/4 09:00–2/12 報名</b>（1/4 才開放，現列待開放）。<b style="color:var(--red)">St. Catherine's 紅磡 PN 影片面試 1/2–1/10 17:00 死線（剩 24 天）</b>；<b style="color:var(--red)">劍鳴 PN 1/6 09:00 開放（剩 20 天）、民生 PN 1/22–25</b>；<b style="color:var(--red)">VEO PN 已於 12/14 17:00 截止</b>；<b style="color:var(--red)">蘇浙 KCS 兩歲班 N1 報名日只有 9/5 一天，已錯過</b>。</b></p>
     <ul style="margin:6px 0 0" data-page-node-id="zDlNp96mzrNPS9GftOpKVY">
       <li data-page-node-id="FCcXjItI1byivD4JObQNS6"><b data-page-node-id="1lXNfuRPQGt65gUB6680Ao">已開放（約克）</b> —— 全年接受報名、出生即可網上申請（<a href="https://www.york.edu.hk" target="_blank" rel="noopener" data-page-node-id="zyGqNwn2Q7SDdUiZ2wNT46">york.edu.hk 報名</a>）。</li>
       <li data-page-node-id="fjqLl4K9j9QblNJGWHQaSc"><b data-page-node-id="yGvsmmx8Nsmx4r33uUnOVj">已開放（德萃 St. Hilary's 紅磡）</b> —— 2026-08-10 起滾動；<b data-page-node-id="0J1MiJiIUQY1lGiTa1Y9tN">10/3（六）開放日</b>、<b data-page-node-id="GDuBzBjVAtHvLZX10d7zKl">首輪面試 10/17（六）馬鞍山／10/24（六）紅磡</b>；滾動收表、愈早交愈早排面試（<a href="https://sas.hktedu.com/SHKG/2027" target="_blank" rel="noopener" data-page-node-id="xZY8a7AyvYo5Y5vtyXMzeT">sas.hktedu.com/SHKG/2027 報名</a> · <a href="https://kindergarten.sthilarys.edu.hk/?page_id=943" target="_blank" rel="noopener">幼稚園部收生頁</a>）。</li>
@@ -141,7 +172,7 @@
       <li><b style="color:var(--red)">⚠️ 已錯過（蘇浙 KCS 兩歲班 N1）</b> —— 官網 2026-08-28 已公布 27/28 N1 申請須知：<b>報名日只有 2026-09-05（六）09:00–12:00 一天</b>，須<b>親身</b>到北角清華街 30 號學校禮堂遞交（報名費 HK$40 現金、不接受郵寄）。面試通知 10 月中、面試 10 月下旬。建議即致電 <b>2578 0402</b> 問候補。（<a href="https://www.kcs.edu.hk/nursery/pdf/2026-2027/%E6%96%B0%E7%94%9F%E5%A0%B1%E5%90%8D%E9%80%9A%E7%9F%A5.pdf" target="_blank" rel="noopener">N1 申請須知 PDF</a>）</li>
       <li data-page-node-id="ZIOX9wfYp2hKJcyMbVryAI"><b data-page-node-id="L9V9hOXLozeiPgQDa5lSXp">劍鳴 K1 已截止</b> —— <b data-page-node-id="DwCYwNtZcA7Co1y8GOO9U6">2026-09-09 已截止</b>（PN <b>2027-01-06 09:00 至 01-13 17:00</b> 才開，<b>官網 PDF 已核實</b>、接見月份 2027 年 3 月、須 2025-08-31 或之前出生（寶寶符合）；報名頁 keenmind.com.hk），群友口中「LH SC KM」三強之一。</li>
       <li data-page-node-id="koAjqjRBsr6CUpX2uWKcEF"><b data-page-node-id="Vrels21FZyltQGD5fhCqL7">已開放（維多利亞 VEO，本週最大進展）</b> —— <b data-page-node-id="C6TgwLYmxZCJUR88FOJrGB">2026-09-14（一）10:00 起至 2026-12-14（一）17:00</b> 接受 PN 申請；寶寶 2025-01 出生<b>全部 8 個校舍均符合</b>（何文田／海怡／中康怡／銅鑼灣海峰園收 2024/9–2025/10；寶翠／君匯港／下康怡／海濱收 2024/9–2025/7）。最多可選 6 個志願、報名費每份 HK$40；首輪面試 2027/1/8（五）或 1/9（六），二輪 1/18–1/29，結果 2027/3/5 電郵通知。</li>
-      <li><b>已開放（迦南幼稚園 Cannan）</b> —— 官網英語申請頁已顯示「The application for 2027/28 PN Admission is now open」，出生須 2025-12-31 或之前（2025-01 寶寶符合）；九龍塘、窩打老道、黃埔、匯景、小西灣、海濱、欣景等分校均開放。報名期 <b style="color:var(--red)">9/14–10/19（剩 5 天）</b>（二手彙整，官網未列截止日）；9–10 月各分校辦開放日（<b>九龍塘 10/17 最後一場</b>，名額有限須網上登記）。本週再核實：cannan.edu.hk/admission 各分校仍顯示「2027/28 PN Admission is now open」。完整時間軸（二手彙整 TOPSchool／gostudy，官網僅列開放日）：<b>遞交網上申請 9/14–10/19</b> → <b>10/23 前電郵通知面試日期</b> → <b>11 月上旬新生面試</b>（唱遊熱身＋認知／精細動作遊戲，廣東話主導）→ <b>11/23–27 電郵通知結果</b> → <b>2027/1/7–9 統一註冊</b>（須交註冊證正本＋註冊費 半日 HK$970／全日 HK$1,570）。設 PN 分校共 7 間：九龍塘總校、窩打老道、麗港城、小西灣、黃埔花園、海濱花園、富榮花園。（<a href="https://www.cannan.edu.hk/admission" target="_blank" rel="noopener">cannan.edu.hk 網上申請</a> · <a href="https://cannan.ievent.hk/formStandard/start/3041?reset=1&amp;group=&amp;lang=en" target="_blank" rel="noopener">幼兒園開放日登記</a>）。</li>
+      <li><b>已開放（迦南幼稚園 Cannan）</b> —— 官網英語申請頁已顯示「The application for 2027/28 PN Admission is now open」，出生須 2025-12-31 或之前（2025-01 寶寶符合）；九龍塘、窩打老道、黃埔、匯景、小西灣、海濱、欣景等分校均開放。二手報名期 9/14–10/19 <b style="color:var(--red)">（已過，但官網 12/17 仍顯示 now open，須致電確認）</b>（二手彙整，官網未列截止日）；9–10 月各分校辦開放日（<b>九龍塘 10/17 最後一場</b>，名額有限須網上登記）。本週再核實：cannan.edu.hk/admission 各分校仍顯示「2027/28 PN Admission is now open」。完整時間軸（二手彙整 TOPSchool／gostudy，官網僅列開放日）：<b>遞交網上申請 9/14–10/19</b> → <b>10/23 前電郵通知面試日期</b> → <b>11 月上旬新生面試</b>（唱遊熱身＋認知／精細動作遊戲，廣東話主導）→ <b>11/23–27 電郵通知結果</b> → <b>2027/1/7–9 統一註冊</b>（須交註冊證正本＋註冊費 半日 HK$970／全日 HK$1,570）。設 PN 分校共 7 間：九龍塘總校、窩打老道、麗港城、小西灣、黃埔花園、海濱花園、富榮花園。（<a href="https://www.cannan.edu.hk/admission" target="_blank" rel="noopener">cannan.edu.hk 網上申請</a> · <a href="https://cannan.ievent.hk/formStandard/start/3041?reset=1&amp;group=&amp;lang=en" target="_blank" rel="noopener">幼兒園開放日登記</a>）。</li>
       <li data-page-node-id="J9BPRAPG0RkGGZRqFns2hj">其後：民生 PN 官網已定 <b>2027/1/22–25</b>（10:00–16:00 網上）→ 劍鳴 PN 2027/1/6–13 → 學之園 PN 2026 年 12 月公布報名期（約 2027/1–2 收表）→ SPN 2027/3/1–5。</li>
       <li data-page-node-id="0ueAonFZV5BqNbrvTi3UHv"><b style="color:var(--red)">根德園已於 2026-06-30 停辦</b>、基督堂 CCKG 無 N 班／無 K1；<b>高主教幼稚園部亦無 N 班</b>（27/28 K1 網上 10/5–10/16、親身 10/31，不適用 2025-01 寶寶）—— 三校均不適用於 2 歲班。學之園 8 校舍將於 <b>2026-10-31（六）09:00–12:00 / 13:00–16:00</b> 辦開放日（無需報名），PN 報名期仍要等 12 月公布。</li>
     </ul>
@@ -168,7 +199,7 @@
           <td data-page-node-id="eg3yHKPrsS8nii45lwO9AY"><b data-page-node-id="kUHAaUER3NfMGrPEnEMh2z">2026-08-10</b>（網上報名）</td>
           <td data-page-node-id="DdVt6DyZOgEF0jVKzdfDv1">滾動（滿 2 歲即可申請）</td>
           <td data-page-node-id="eJABOJGWh0F7wVtZRpBz1A"><span class="tag t-green" data-page-node-id="EAQ38cl8qBdAtD0vBiPats">PN → K1 直升</span></td>
-          <td data-page-node-id="SUQDzPsVMeLDiyvd723iPj">已開放 · 滾動；<b>紅磡開放日已於 10/3 舉行</b>、<b>首輪面試 10/17（六）馬鞍山／10/24（六）紅磡</b>（9/30 前提交者 10 月初收面試邀請）；寶寶 2027-01 滿 2 歲即可入學。<a href="https://sas.hktedu.com/SHKG/2027" target="_blank" rel="noopener">sas.hktedu.com/SHKG/2027</a> 報名 · <a href="https://kindergarten.sthilarys.edu.hk/?page_id=943" target="_blank" rel="noopener">幼稚園部收生頁</a></td>
+          <td data-page-node-id="SUQDzPsVMeLDiyvd723iPj">已開放 · 滾動；<b>首輪面試 10/17（六）馬鞍山／10/24（六）紅磡已舉行</b>；<b style="color:var(--green)">本週 12/17 官網確認 2027-28 仍 NOW OPEN、滾動收表</b>，遲交／2027-11 起才合資格者面試邀請改 12 月初發出（面試後 1 週放榜）。寶寶 2027-01 滿 2 歲即可入學。<a href="https://sas.hktedu.com/SHKG/2027" target="_blank" rel="noopener">sas.hktedu.com/SHKG/2027</a> 報名 · <a href="https://kindergarten.sthilarys.edu.hk/?page_id=943" target="_blank" rel="noopener">幼稚園部收生頁</a></td>
         </tr>
         <tr data-page-node-id="Iy3zjwIYlAiMdQqgNzfkBF">
           <td class="school" data-page-node-id="TKFOT77TncAI3SPOxdwzoe">啟思幼稚園幼兒園 Creative<br data-page-node-id="mOBC5kwOsJDhs3j4lIIZPH"><span class="sub" data-page-node-id="fPcTPPE2XFzDUyFdbYMjny">九龍塘正校＋匯景</span></td>
@@ -200,7 +231,7 @@
           <td data-page-node-id="zGLnEaet3lbuHPV5CZ0Wfq"><b data-page-node-id="2J1LxLdU58GodJ5boaWZgw">2026-09-14</b> 上午 10:00</td>
           <td data-page-node-id="QJTCW5dPCkkpTjtWmVCeTD"><b data-page-node-id="VC0wHxPFY4cAY30r5z21dF">2026-12-14</b> 下午 5:00</td>
           <td data-page-node-id="toBTzx2bAJzMlCq1gf6YEl"><span class="tag t-amber" data-page-node-id="RBsstsLsuESJxiwHJy0gk9">PN → K1 · 偏國際／直資</span></td>
-          <td data-page-node-id="ZzJY3wp7rEjK6ZguvKP5BT">IB 課程，升本地傳統私小（三私一直）非其最強項，多數家長目標國際學校或直資。官網首頁確認「AY2027/28 Nursery (K1) &amp; Pre-Nursery (PN) Classes are NOW OPEN」。PN 收 2024/9–2025/10 出生（2025-01 寶寶符合，8 校舍全收）；K1 窗口 9/7 10:00–10/26 17:00（不適用 2025-01 寶寶）。最多 6 個校舍志願、每份 HK$40；PN 首輪面試 2027/1/8–9、二輪 1/18–29、<b>放榜 2027/3/5</b>。</td>
+          <td data-page-node-id="ZzJY3wp7rEjK6ZguvKP5BT">IB 課程，升本地傳統私小（三私一直）非其最強項，多數家長目標國際學校或直資。<b style="color:var(--red)">PN 報名已於 2026-12-14 17:00 截止</b>（官網申請頁明示 "Application closed"）；PN 收 2024/9–2025/10 出生。最多 6 個校舍志願、每份 HK$40；PN 首輪面試 2027/1/8–9、二輪 1/18–29、<b>放榜 2027/3/5</b>。</td>
         </tr>
         <tr data-page-node-id="OmgOnxp1UNzJ4jBsJlqJhb">
           <td class="school" data-page-node-id="iDuGqPGmbGc4tECE1qgONp">迦南幼稚園 Cannan<br data-page-node-id="KIiEjk1cQpJIDoDGFH3UQb"><span class="sub" data-page-node-id="vZdCR1qzPHkRLK1yPoogFI">12 分校 ＋ 7 幼兒園</span></td>
@@ -208,9 +239,9 @@
           <td data-page-node-id="Kz8rCMccLBIi1RamyhZxV3"><b>2026-09-14</b>（官網已開放）</td>
           <td data-page-node-id="e95bIDXz7vnU64SJvP5DXb"><b>2026-10-19</b>（二手來源，官網未列截止）</td>
           <td data-page-node-id="8heoToOAMMAW2GuUhip8q7"><span class="tag t-green" data-page-node-id="DFkqG0Daz9Ce6meNBmJGsR">PN → K1 直升</span></td>
-          <td data-page-node-id="tWBUzqoWR9FNaEIfNZq5c2">官網確認 27/28 PN 已開放（九龍塘、窩打老道、黃埔、匯景、小西灣、海濱、富榮等分校）；出生須 2025-12-31 或之前（2025-01 寶寶符合）；HK$40 只接受網申、全部申請均安排面見（約 0.5–1 小時）。報名期 9/14–10/19 為二手彙整（gostudy），官網未列截止日，建議盡早遞交。<b>開放日須於官網登記</b>（九龍塘 10/3、10/17）。全年學費約 HK$69,905（分 11 期）。<a href="https://www.cannan.edu.hk/admission" target="_blank" rel="noopener">cannan.edu.hk 網上申請</a></td>
+          <td data-page-node-id="tWBUzqoWR9FNaEIfNZq5c2">官網確認 27/28 PN 已開放（九龍塘、窩打老道、黃埔、匯景、小西灣、海濱、富榮等分校）；出生須 2025-12-31 或之前（2025-01 寶寶符合）；HK$40 只接受網申、全部申請均安排面見（約 0.5–1 小時）。<b style="color:var(--red)">二手截止日 10/19 已過，但本週 12/17 官網各分校頁仍顯示 "now open"，未遞交者即日網申並致電校方確認是否仍收表</b>。全年學費約 HK$69,905（分 11 期）。<a href="https://www.cannan.edu.hk/admission" target="_blank" rel="noopener">cannan.edu.hk 網上申請</a></td>
         </tr>
-        <tr data-page-node-id="vrbBbJ5eCCYVgTfOWsdpUz" data-open="2027-01-22" data-dl="2027-01-25">
+        <tr data-page-node-id="vrbBbJ5eCCYVgTfOWsdpUz">
           <td class="school" data-page-node-id="dCIQ7AWFLnP3nYsHvXVFE9">民生書院幼稚園 Munsang<br data-page-node-id="1jAFcGLTlvOstmCKEfubo8"><span class="sub" data-page-node-id="gMdK7jqhkkHSCrEvXmZOJu">九龍城 · 一條龍</span></td>
           <td data-page-node-id="SKEMAt24uPmTeEeHBS62do"><span class="tag t-green" data-page-node-id="92GtRyM6rfPJzX3ZHijqtG">有（Nursery，2025 新開）</span></td>
           <td data-page-node-id="3aUnMEaRLUXK1hPQIoU97U"><b>2027-01-22 至 01-25</b>（10:00–16:00 網上）</td>
@@ -220,13 +251,13 @@
         </tr>
         <tr data-page-node-id="3J2j0gZ7YAN3wPem6RUCFq">
           <td class="school" data-page-node-id="oTY43ChX5nzWQjb1iwdanQ">學之園 Learning Habitat<br data-page-node-id="ZAb4kq8zg0Z8xJaBPVqawG"><span class="sub" data-page-node-id="lbFYBoH3p2L7cO46cJeae9">全港 8 間分校</span></td>
-          <td data-page-node-id="8KTRpfwaMBNz0exPTTlkhn"><span class="tag t-amber">PN 12 月公布</span><br><span class="sub">10/31 開放日 · 無需報名</span></td>
-          <td data-page-node-id="X3tu26CTlYoYa11nf6GHih">PN 收 2024/8/15–2025/12/31 出生（2025-01 寶寶符合），報名期 <b>2026 年 12 月公布</b>（往年約 1/2–2/13 收表）；K1 8/1–10/16（不適用 2025-01 寶寶）。<b>8 校舍開放日 2026-10-31（六）09:00–12:00 / 13:00–16:00，無需報名。</b></td>
-          <td data-page-node-id="UlInEOcB1SV6JaR046XX5v"><span class="tag t-amber" data-page-node-id="uZW2oRCkOSprhyRbhVpmH0">待公布</span></td>
+          <td data-page-node-id="8KTRpfwaMBNz0exPTTlkhn"><span class="tag t-amber">PN 已公布 · 1/4 開放</span><br><span class="sub">2027/1/4 09:00 起</span></td>
+          <td data-page-node-id="X3tu26CTlYoYa11nf6GHih">PN 收 <b>2024/8/15–2025/8/13 出生</b>（2025-01 寶寶符合），報名期 <b>2027-01-04 09:00 至 02-12</b>；面試 <b>2027/3/8 或 3/9</b>、安排電郵 2/19、開學 2027/8/13。K1 8/1–10/16（不適用 2025-01 寶寶）。8 校舍開放日 2026-10-31 已舉行。</td>
+          <td data-page-node-id="UlInEOcB1SV6JaR046XX5v"><span class="tag t-amber">2027-02-12 截止</span></td>
           <td data-page-node-id="aA09u0qQQG9bO8LF1MV91j"><span class="tag t-green" data-page-node-id="gOQvtEXbX7A5cFcB0WwNVx">PN → K1 · 升三私一直最強</span></td>
-          <td data-page-node-id="MYMbdu2bmNu0E1XX6xOsYt">官方明示「PN 申請時段將於 2026 年 12 月公布」（非牟利機構官方頁面），<b data-page-node-id="UBuhbgN7NlinBtWGQDuBRF">適合 2024/8/15–2025/12/31 出生</b>，現只能先登記意向；K1 已開放（8/1–10/16）。<br data-page-node-id="5iL2KaUz70SdNCxze0LD23"><a href="https://www.learninghabitat.org/zh-hk/admission/online-application" target="_blank" rel="noopener" data-page-node-id="Fy2XwmnLaV49esCFX9TkFN">網上申請系統</a></td>
+          <td data-page-node-id="MYMbdu2bmNu0E1XX6xOsYt"><b style="color:var(--green)">官網 2026-12-17 已公布 PN 時段：2027-01-04 09:00 至 02-12 網上申請</b>；<b>收 2024/8/15–2025/8/13 出生</b>（2025-01 寶寶符合；<b style="color:var(--red)">上限較舊資料由 12/31 收緊至 8/13</b>）；面試 2027/3/8 或 3/9，安排電郵 2/19；每人限選一間校舍。K1 已於 10/16 截止（不適用）。<br><a href="https://app.learninghabitat.org/oas/register.php?lang=tc" target="_blank" rel="noopener">網上申請系統</a></td>
         </tr>
-        <tr data-page-node-id="qxq06NCbuj6ERKxA9GKGHj" data-open="2027-01-06" data-dl="2027-01-13">
+        <tr data-page-node-id="qxq06NCbuj6ERKxA9GKGHj">
           <td class="school" data-page-node-id="AO9ezCtC93sN4VgRLwnYPW">劍鳴幼稚園 Keen Mind<br data-page-node-id="aYuJDswoh1iq5DceICujus"><span class="sub" data-page-node-id="B7oJoneoF3KzCh5fgO3Hvy">九龍塘 · 金巴倫道 13 號</span></td>
           <td data-page-node-id="JRl4aSq73GYIu1gJso2iuk"><span class="tag t-green" data-page-node-id="FRWinu2aLwFlseHEG0RJzw">有（N / PN）</span></td>
           <td data-page-node-id="rLdrrmMPNfGOrxWJHrPcN3">K1：<b data-page-node-id="HafyaVbaShj7COCw9Nqf0B">2026-09-02 至 09-09</b><br data-page-node-id="dmEmLMGvB0QwjGybL7Ne13">PN：<b data-page-node-id="8AlAyfHXzO59ajoAEJsUYq">2027-01-06 至 01-13</b></td>
@@ -286,7 +317,7 @@
   </div>
 
   <div class="card" data-page-node-id="6XMq53uOzkTkCgvQVwm7dr">
-    <h2 data-page-node-id="SwB0dA0mc21HCwWALvI7eZ"><span class="no" data-page-node-id="GRVEQTCZXDCZ9jPrOZoZ4b">2</span>直接報名連結 ＋ 當前開放狀態（2025-01 出生，核實至 2026-10-14）</h2>
+    <h2 data-page-node-id="SwB0dA0mc21HCwWALvI7eZ"><span class="no" data-page-node-id="GRVEQTCZXDCZ9jPrOZoZ4b">2</span>直接報名連結 ＋ 當前開放狀態（2025-01 出生，核實至 2026-12-17）</h2>
     <div class="filters" id="fbar"></div>
     <table data-page-node-id="fPaXhFLr9YkvEgVpk88hib">
       <thead data-page-node-id="2JgoJacA2GzIuOXHKa0y8E">
@@ -301,8 +332,8 @@
         </tr>
         <tr data-page-node-id="BTsigk2nq7VPJ69GIGvZpc">
           <td class="school" data-page-node-id="mcg5fiZUMhWQxZKaEgxyin">德萃 St. Hilary's</td>
-          <td data-page-node-id="ivTubQtpge4G2ICpxifWMI"><span class="tag t-green">已開放 · 滾動（須滿 2 歲）</span><br><span class="sub">面試 10/17 馬鞍山／10/24 紅磡</span></td>
-          <td data-page-node-id="s38w3Y75sXf52mgQbAFSmz">2026-08-10 起滾動收表；<b>紅磡校舍開放日已於 10/3 舉行</b>、<b>首輪面試 10/17（六）馬鞍山校區 或 10/24（六）紅磡校區</b>；9/30 前提交者已於 10 月初收到面試邀請。<b>本週官網核實補充：遲交／2027 年 11 月或以後才合資格入學的幼兒，將於 2026 年 12 月初收到面試邀請</b>（面試後 1 星期內放榜，非早輪者 2 星期內）。寶寶 2027-01 滿 2 歲即可入學。</td>
+          <td data-page-node-id="ivTubQtpge4G2ICpxifWMI"><span class="tag t-green">已開放 · 滾動（須滿 2 歲）</span><br><span class="sub">2027/28 NOW OPEN · 面試安排待通知</span></td>
+          <td data-page-node-id="s38w3Y75sXf52mgQbAFSmz">2026-08-10 起滾動收表；<b>首輪面試 10/17（六）馬鞍山／10/24（六）紅磡已舉行</b>。<b style="color:var(--green)">本週 12/17 官網核實：2027-28 Admissions NOW OPEN，遞交後一週內招生官聯絡確認收件，面試安排其後通知（面試後 1 週放榜）</b>；遲交／2027-11 起才合資格者面試邀請 12 月初發出。寶寶 2027-01 滿 2 歲即可入學。</td>
           <td data-page-node-id="NkwwvKqaBllUZWmKmXAgAY"><a href="https://sas.hktedu.com/SHKG/2027" target="_blank" rel="noopener">sas.hktedu.com/SHKG/2027</a><br><a href="https://kindergarten.sthilarys.edu.hk/?page_id=943" target="_blank" rel="noopener">幼稚園部收生頁</a></td>
         </tr>
         <tr data-page-node-id="j7mhZxhLXOAwcGWNMnB40U">
@@ -311,7 +342,7 @@
           <td data-page-node-id="ZJdb1qfW347JKUXcbk7WgC">第一輪 <b>7/22–10/31</b>（11/1 起第二輪）；<b>PN 面試 2026-10-01 至 10-31（本月進行中，電郵通知）</b>；PN 放榜 11/30；K1 面試 11/1–11/30、放榜 12/11、註冊 2027/1/7–9。</td>
           <td data-page-node-id="g4keqPii8GM5PvQBxBOEWE"><a href="http://www.creative.edu.hk/admissions/" target="_blank" rel="noopener">creative.edu.hk/admissions</a><br><a href="https://creativeadmission.eclasscloud.com/admission.html#schools" target="_blank" rel="noopener">啟思網上報名系統</a></td>
         </tr>
-        <tr data-page-node-id="Ds1KZgPReIoBM9WhehaMdd" data-dl="2027-01-10" data-dl-label="影片面試提交" data-dl-note="影片面試提交：2027-01-02 10:00 至 01-10 17:00，逾期不收；MOV/MP4/AVI/WMV、最大 500MB、最長 3 分鐘；用 Gmail 上載至 submissions.stcatherines.edu.hk（只可一條，保留影片至 3/30）；開場報孩子姓名及申請編號，內容含親子互動／戶外運動／玩具遊戲／家長感言；2/2 電郵公布入圍，面試 2/22 或 2/23。">
+        <tr data-page-node-id="Ds1KZgPReIoBM9WhehaMdd" data-dl-label="影片面試提交" data-dl-note="影片面試提交：2027-01-02 10:00 至 01-10 17:00，逾期不收；MOV/MP4/AVI/WMV、最大 500MB、最長 3 分鐘；用 Gmail 上載至 submissions.stcatherines.edu.hk（只可一條，保留影片至 3/30）；開場報孩子姓名及申請編號，內容含親子互動／戶外運動／玩具遊戲／家長感言；2/2 電郵公布入圍，面試 2/22 或 2/23。" data-dl="2027-01-10">
           <td class="school" data-page-node-id="EfuHAIZ3AlaV9j2v6fqQ1X">St. Catherine's 紅磡校舍 PN</td>
           <td data-page-node-id="Ocr1F0GvcJ8HziDWmRrc15"><span class="tag t-amber">影片面試待提交</span><br><span class="sub">1/10 17:00 死線</span></td>
           <td data-page-node-id="6DibYPeXXKrc2rfbfveEJd"><b style="color:var(--red)">影片面試提交死線：2027-01-10（日）17:00，逾期不收</b>（來源：SC 官方 PDF「Video Submission Details for 2027-2028 Entry」，2026-12-11 家長提供）。報名已於 9/29 17:00 截止。<br><b>提交期</b> 2027-01-02 10:00 至 01-10 17:00；<b>格式</b> MOV/MP4/AVI/WMV、最大 500MB、最長 3 分鐘（正常速度）；<b>開場</b> 報孩子姓名及申請編號；<b>語言</b> 粵語或英語；<b>內容</b> 親子互動（說故事／閱讀／唱歌）、戶外運動（慢跑／公園玩）、玩具遊戲（Lego／穿珠／拼圖）、家長感言（簡述孩子性格和興趣）；<b>上載</b> 用 Gmail 帳戶上載一條影片至 submissions.stcatherines.edu.hk（<b>請勿上載多於一條</b>，保留影片至 2027-03-30）；<b>其後</b> 2027-02-02 電郵公布入圍實體面試者，面試 02-22 或 02-23。</td>
@@ -323,34 +354,34 @@
           <td data-page-node-id="5oTpGU2aYfVQzw53EedPvc">2026-11-26 放榜</td>
           <td data-page-node-id="MTzo9gEuQ176Gb1RUrVl47"><a href="https://www.stcatherines.edu.hk" target="_blank" rel="noopener" data-page-node-id="L0HhdbbQUVugGX6CatQKEV">stcatherines.edu.hk</a></td>
         </tr>
-        <tr data-page-node-id="0DDUJCvX6FCWik8HpjckD8" data-dl="2026-12-14">
+        <tr data-page-node-id="0DDUJCvX6FCWik8HpjckD8">
           <td class="school" data-page-node-id="bKZ2ZNZD1mduoAprInftpC">維多利亞 VEO</td>
-          <td data-page-node-id="hjyrja1kMrvtJ3RvQzK4GT"><span class="tag t-green" data-page-node-id="hHJFULpKQVBImB4LQGTeqB">現正接受報名</span></td>
-          <td data-page-node-id="bxN91a30Gg6ai8XDahQvwu">9/14 10:00 已開放 → <b>12/14 17:00 截止</b>；PN 收 2024/9–2025/10 出生（2025-01 寶寶符合，8 校舍全收）；面試 2027/1/8–9、二輪 1/18–29（有兄姊在讀可免二輪）、<b>放榜 3/5</b>。最多 6 個校舍志願、每份 HK$40。K1 窗口 9/7 10:00–10/26 17:00（不適用 2025-01 寶寶）。</td>
+          <td data-page-node-id="hjyrja1kMrvtJ3RvQzK4GT"><span class="tag t-gray" data-page-node-id="hHJFULpKQVBImB4LQGTeqB">已於 12/14 17:00 截止</span></td>
+          <td data-page-node-id="bxN91a30Gg6ai8XDahQvwu"><b style="color:var(--red)">9/14 10:00 已開放 → 12/14 17:00 已截止</b>（官網申請頁明示 "Application closed"）；PN 收 2024/9–2025/10 出生。面試 2027/1/8–9、二輪 1/18–29（有兄姊在讀可免二輪）、<b>放榜 3/5</b>。最多 6 個校舍志願、每份 HK$40。</td>
           <td data-page-node-id="S66BVtDbE6xJBZIRrGZf6J"><a href="https://veo-admissions.victoria.edu.hk/zh" target="_blank" rel="noopener">veo-admissions（PN/K1）</a><br><a href="https://www.victoria.edu.hk/zh-hk/application-procedure/" target="_blank" rel="noopener">victoria.edu.hk 申請程序</a></td>
         </tr>
         <tr data-page-node-id="uAPHYpKnDgroKr1amRzm2Q">
           <td class="school" data-page-node-id="VuOyI94QqqF0cXRWQ8co2o">迦南幼稚園 Cannan（含金巴倫迦南）</td>
-          <td data-page-node-id="F8fDlbr3PY9Ph2SZRAPNcM"><span class="tag t-gray">已於 10/19 截止</span><br><span class="sub">等候面試／結果通知</span></td>
-          <td data-page-node-id="yEniQzZfZSJgDMxTeZ0nQG">本週官網再核實：各分校頁仍顯示 "2027/28 PN Admission is now open"。出生須 2025-12-31 或之前（2025-01 寶寶符合）；HK$40 只接受網申、全部申請均安排面見（約 0.5–1 小時）。本週再核實：cannan.edu.hk/admission 各分校仍顯示「2027/28 PN Admission is now open」。完整時間軸（二手彙整 TOPSchool／gostudy，官網僅列開放日）：<b>遞交網上申請 9/14–10/19</b> → <b>10/23 前電郵通知面試日期</b> → <b>11 月上旬新生面試</b>（唱遊熱身＋認知／精細動作遊戲，廣東話主導）→ <b>11/23–27 電郵通知結果</b> → <b>2027/1/7–9 統一註冊</b>（須交註冊證正本＋註冊費 半日 HK$970／全日 HK$1,570）。設 PN 分校共 7 間：九龍塘總校、窩打老道、麗港城、小西灣、黃埔花園、海濱花園、富榮花園。</td>
+          <td data-page-node-id="F8fDlbr3PY9Ph2SZRAPNcM"><span class="tag t-amber">二手 10/19 截止 · 官網仍顯示開放</span><br><span class="sub">須致電校方確認</span></td>
+          <td data-page-node-id="yEniQzZfZSJgDMxTeZ0nQG"><b style="color:var(--red)">二手來源報名期 9/14–10/19 已過，但本週 12/17 官網各分校頁仍寫 "The preliminary record for 2027/28 PN Admission is now open"</b>。出生須 2025-12-31 或之前（2025-01 寶寶符合）；HK$40 只接受網申、全部申請均安排面見。<b style="color:var(--red)">未遞交者即日網申並致電確認是否仍收表</b>。後續：面試通知 → 11 月上旬面試 → 11/23–27 放榜 → 2027/1/7–9 註冊。</td>
           <td data-page-node-id="CfOBBTX7yiNuRz8CY02yHG"><a href="https://www.cannan.edu.hk" target="_blank" rel="noopener">cannan.edu.hk 網上申請</a><br><a href="https://cannanktn.cloudoase.com/zh" target="_blank" rel="noopener">九龍塘金巴倫道分校</a><br><a href="https://cannan.ievent.hk/formStandard/start/3041?reset=1&amp;group=&amp;lang=en" target="_blank" rel="noopener">幼兒園開放日登記</a></td>
         </tr>
-        <tr data-page-node-id="pxHNBgiuRaAo90xy6DGr8T">
+        <tr data-page-node-id="pxHNBgiuRaAo90xy6DGr8T" data-open="2027-01-22" data-dl="2027-01-25">
           <td class="school" data-page-node-id="BZSAsTZkDnix5pEvfRCfIC">民生書院幼稚園</td>
           <td data-page-node-id="8ICJyjz3makelVnmZCw475"><span class="tag t-amber">未開放</span><br><span class="sub">2027-01-22 開放</span></td>
-          <td data-page-node-id="rpHxqPVhgIEo0v34QGFmRF">本週 2026-10-14 登錄官網「收生時間表 (2027-28)」再核實：網上報名 <b>2027-01-22 至 01-25（每日 10:00–16:00）</b>、適齡 <b>2024/11/1–2025/8/31</b>（2025-01 寶寶符合）；更改個人資料 1/26–27、面見安排查閱 2/25 12:00 起、面見 <b>3/6 或 3/13（六）</b>、結果 4/10 12:00 起、註冊 4/17</td>
+          <td data-page-node-id="rpHxqPVhgIEo0v34QGFmRF">本週 2026-12-17 登錄官網「收生時間表 (2027-28)」再核實：網上報名 <b>2027-01-22 至 01-25（每日 10:00–16:00）</b>、適齡 <b>2024/11/1–2025/8/31</b>（2025-01 寶寶符合）；更改個人資料 1/26–27、面見安排查閱 2/25 12:00 起、面見 <b>3/6 或 3/13（六）</b>、結果 4/10 12:00 起、註冊 4/17</td>
           <td data-page-node-id="JYEwrJ1emDxcpt6n5M8Zux"><a href="https://nursery.munsang.edu.hk/index.php?pid=np-80" target="_blank" rel="noopener">nursery.munsang.edu.hk 網上申請</a></td>
         </tr>
-        <tr data-page-node-id="Wb68S0lyIHLEP9DPGaf8nM">
+        <tr data-page-node-id="Wb68S0lyIHLEP9DPGaf8nM" data-open="2027-01-04" data-dl="2027-02-12">
           <td class="school" data-page-node-id="AJQV5GjkDKuSK92cCYnpCF">學之園 Learning Habitat</td>
-          <td data-page-node-id="CAtxuv7OiuJkguz73SvDFb"><span class="tag t-amber" data-page-node-id="ou8YenKEAc2poTvTF4Dm1L">PN 12 月公布</span></td>
-          <td data-page-node-id="Dg7JnYG09PXOuYUwVzZrLD">K1 8/1–10/16（不適用 2025-01 寶寶）；PN 收 <b>2024/8/15–2025/12/31</b> 出生，<b>報名期 2026 年 12 月公布</b>（往年約 1/2–2/13）；<b style="color:var(--green)">本週登錄官網申請頁再核實：PN 時段仍顯示 "To be announced in December 2026"（維持不變）</b>。K1 於 <b>10/16</b> 截止但不適用 2025-01 寶寶</td>
+          <td data-page-node-id="CAtxuv7OiuJkguz73SvDFb"><span class="tag t-amber" data-page-node-id="ou8YenKEAc2poTvTF4Dm1L">PN 1/4 開放 · 已公布</span></td>
+          <td data-page-node-id="Dg7JnYG09PXOuYUwVzZrLD"><b style="color:var(--green)">本週 12/17 官網申請頁已公布：PN 報名 2027-01-04 09:00 至 02-12</b>（1/4 才開放）；收 <b>2024/8/15–2025/8/13 出生</b>（2025-01 寶寶符合，<b style="color:var(--red)">上限由 12/31 收緊至 8/13</b>）；面試 <b>2027-03-08 或 03-09</b>、安排電郵 2/19、開學 2027-08-13；每人限選一間校舍。K1 8/1–10/16 已截止（不適用 2025-01 寶寶）。</td>
           <td data-page-node-id="5qrd7edLjZhd32EFifkbvm"><a href="https://app.learninghabitat.org/oas/register.php?lang=tc" target="_blank" rel="noopener" data-page-node-id="EE1FKqj3gtqK7NXMNdwohT">網上申請系統</a></td>
         </tr>
-        <tr data-page-node-id="DKAf0nX0CLmQg2QomJjnwz">
+        <tr data-page-node-id="DKAf0nX0CLmQg2QomJjnwz" data-open="2027-01-06" data-dl="2027-01-13">
           <td class="school" data-page-node-id="7ZH2KTTWh9JcnQBLW2yJDX">劍鳴幼稚園 Keen Mind</td>
           <td data-page-node-id="WPvGTN0g3bC24ElYTs3pRG"><span class="tag t-gray" data-page-node-id="BGEnTsX6d3UplF9oGxKYao">K1 9/9 已截止</span><br data-page-node-id="NHou0GQSx8ETeW7yRE6UvL"><span class="tag t-amber" data-page-node-id="zyIm8BBNwH2kAl7Nnuw3lU">PN 2027/1/6 開放</span></td>
-          <td data-page-node-id="Tcgy2uUqr4XHxoVxRTYpNf">K1：2026-09-02 至 09-09（已截止）<br><b>PN：2027-01-06（三）09:00 至 2027-01-13（三）17:00</b>（<b style="color:var(--green)">官網 N1 PDF 本週 2026-10-14 重新下載核實</b>）；開課日期 <b>2027-09-01</b>、接見月份 <b>2027 年 3 月</b>；須 2025-08-31 或之前出生（2025-01 寶寶符合）。全年學費約 HK$72,660（分 11 期）。</td>
+          <td data-page-node-id="Tcgy2uUqr4XHxoVxRTYpNf">K1：2026-09-02 至 09-09（已截止）<br><b>PN：2027-01-06（三）09:00 至 2027-01-13（三）17:00</b>（<b style="color:var(--green)">官網 N1 PDF 已核實（12/17 申請頁再確認連結）</b>）；開課日期 <b>2027-09-01</b>、接見月份 <b>2027 年 3 月</b>；須 2025-08-31 或之前出生（2025-01 寶寶符合）。全年學費約 HK$72,660（分 11 期）。</td>
           <td data-page-node-id="ke3yBxBOAFADRMjb1qcQY4"><a href="http://www.keenmind.com.hk/site/page2.php?id=40" target="_blank" rel="noopener">keenmind.com.hk 網上報名（正確網址）</a></td>
         </tr>
         <tr data-page-node-id="iIcloAgsyDH1BfTIFdhuNs">
@@ -450,7 +481,7 @@
         <tr>
           <td class="school">維多利亞 VEO<span class="sub">入學資訊日 · 4 場講座</span></td>
           <td><b>2026-09-19（六）</b>10:00–11:15（粵語）、12:00–13:00（雙語）<br><span class="tag t-gray">已舉行</span></td>
-          <td>已舉行。九龍及新界區校舍場（九龍塘達之路創新中心展覽館）：IB 課程、三語教學、升小支援＋校長現場問答；港島場 9/12 亦已舉行。PN 報名仍開放至 12/14，未及出席者可直接於官網遞交申請</td>
+          <td>已舉行。九龍及新界區校舍場（九龍塘達之路創新中心展覽館）：IB 課程、三語教學、升小支援＋校長現場問答；港島場 9/12 亦已舉行。PN 報名已於 12/14 截止，本講座屬上一輪資訊</td>
           <td><a href="https://www.victoria.edu.hk/contact-us/" target="_blank" rel="noopener">victoria.edu.hk（招生處）</a></td>
         </tr>
         <tr>
@@ -481,7 +512,7 @@
         <tr>
           <td class="school">維多利亞 VEO<span class="sub">黃埔校舍入學講座</span></td>
           <td>2026-10-03（六）<br>10:30–12:30</td>
-          <td>入學講座 · 黃埔校舍（海逸道 8 號海逸坊 LG01）；PN 網上報名仍開放至 12/14 17:00</td>
+          <td>入學講座 · 黃埔校舍（海逸道 8 號海逸坊 LG01）；PN 網上報名已於 12/14 17:00 截止</td>
           <td><a href="https://www.victoria.edu.hk/zh-hk/application-procedure/" target="_blank" rel="noopener">victoria.edu.hk</a></td>
         </tr></tbody>
             <tr>
@@ -497,7 +528,7 @@
   <div class="card" data-page-node-id="G5omsbFsikWlRvH7j5HXpW">
     <h2 data-page-node-id="SttBAL6gtg7zyUEonskoHt"><span class="no" data-page-node-id="jJV0EyzBp7LrpCvt6K6kbj">3</span>分校明細</h2>
 
-    <h3 style="font-size:15px;margin:6px 0 8px" data-page-node-id="DMisoZYypZilrlkdCB74AG">學之園（8 校）· N 班報名 2026 年 12 月公布</h3>
+    <h3 style="font-size:15px;margin:6px 0 8px" data-page-node-id="qt-lh-detail">學之園（8 校）· PN 報名 2027/1/4 09:00–2/12 已公布（面試 3/8–3/9）</h3>
     <div class="grid" data-page-node-id="fQXp9lP7kjXrdj8vjqGmCR">
       <div class="campus" data-page-node-id="zgoy4VbhlPpFjJGuMgdkzZ"><b data-page-node-id="rJIJGB0PkEHzmHvX39OGra">學之園幼稚園（總校）</b><br data-page-node-id="lBJ03aJy1yFgc2bcGfD6f6">葵青區 · 半日 HK$86,400/年</div>
       <div class="campus" data-page-node-id="u4LEMVC4JXSgA85f3YXneu"><b data-page-node-id="X1YNrpmHxHqEgwX0h6HHdd">凱帆薈</b><br data-page-node-id="ZFLyG4KiILbndF7q6HRXrL">油尖旺 · 半日 HK$86,400／全日 HK$107,100</div>
@@ -508,7 +539,7 @@
       <div class="campus" data-page-node-id="UZ1o6VCGHZwjHe2Z3Q8qUF"><b data-page-node-id="130bjhh0QFNQpG7QZXDkfi">星匯居</b><br data-page-node-id="AjSokIj27pMiUBFo6xvMdX">深水埗 · 半日 HK$90,000</div>
       <div class="campus" data-page-node-id="gqnQ2FWu4tLfcxGkPtmAJh"><b data-page-node-id="BG7TctkGHXiAOjX5UvqCXs">奧運</b><br data-page-node-id="MV9AIY0PXioCcx7HFAs5W3">油尖旺 · 半日 HK$86,400</div>
     </div>
-    <div class="note" data-page-node-id="jDUk6P9aPG3mVREfFzXvi9">K1 已於 2026-08-01（9am）– 2026-10-16 接受網上申請（每人限選一間校舍）；面試 11/9、11/10。PN 申請時段將於 2026 年 12 月公布。</div>
+    <div class="note" data-page-node-id="jDUk6P9aPG3mVREfFzXvi9">K1 已於 2026-08-01（9am）– 2026-10-16 接受網上申請（每人限選一間校舍）；面試 11/9、11/10。<b style="color:var(--green)">PN 報名已公布：2027-01-04 09:00 至 02-12；面試 3/8 或 3/9（2/19 電郵通知）；收 2024/8/15–2025/8/13 出生。</b></div>
 
     <h3 style="font-size:15px;margin:18px 0 8px" data-page-node-id="baLCpKeKkYq24y8IzLGMaT">學之園 8 校區「競爭強弱」二次篩選（群友口碑）</h3>
     <table data-page-node-id="vwf5x1aHg3NeyOysiTAdfU">
@@ -524,7 +555,7 @@
     </table>
     <div class="info" data-page-node-id="k4R4QURGaHktKV8OSxDzJP"><b data-page-node-id="oOQFxpLQ62zeAEE1IvvtmJ">給你（住南昌）的建議</b>：若求「競爭小、容易進」，優先考慮 <b data-page-node-id="4UWezBPKlEFHrrbne7ClNN">星匯居（深水埗）／奧運（油尖旺）</b> 這類地區校；願意跑遠可考慮群友公認「二線」的 <b data-page-node-id="8aBApphm8ZfiFkvEYfROwF">康城（將軍澳）</b> 或 <b data-page-node-id="Ycdc0vng3rAwCLkUWTI2GQ">鰂魚涌（港島）</b>。若要衝「升三私一直」最強口碑，才選 <b data-page-node-id="gmFc5XWua3CxcWosP8jaok">青衣總校／紅磡</b>，但這兩間最難進、面試也最考學術。</div>
 
-    <h3 style="font-size:15px;margin:18px 0 8px" data-page-node-id="lHyvS8j0dqLEyGJa5B68hs">維多利亞教育機構 VEO · PN 報名 9/14 已開放 – 12/14 17:00 截止（面試 2027/1/8–9）</h3>
+    <h3 style="font-size:15px;margin:18px 0 8px" data-page-node-id="lHyvS8j0dqLEyGJa5B68hs">維多利亞教育機構 VEO · PN 已於 12/14 17:00 截止（面試 2027/1/8–9）</h3>
     <div class="grid" data-page-node-id="nKwdDNhk0NJUGnBLcGAe7N">
       <div class="campus" data-page-node-id="0k8pMdxRNGmoCuj42lPsQv"><b data-page-node-id="4sopGtGgm4gqSi39wtuHPl">康怡維多利亞</b><br data-page-node-id="ATGlVXLxhVm9eq0g3I24aw">東區 · 半日 HK$110,913/年</div>
       <div class="campus" data-page-node-id="pH2N2w2KDiAx5FvBtkBOCl"><b data-page-node-id="1aJVBVXmSiGoUWWvIwhYlx">維多利亞（海怡）</b><br data-page-node-id="MRR9QDjly6XAjTXnTlh4FK">南區 · 半日 HK$124,047／全日 HK$207,140</div>
@@ -570,15 +601,15 @@
   </div>
 
   <div class="card" data-page-node-id="zwzcjH0dqG8eypTGS1LHO3">
-    <h2 data-page-node-id="0kxrYPKNg34dATWQPhgzWp"><span class="no" data-page-node-id="BZocBctYqmLrNEzRK9zBRM">5</span>重要提醒（2026-10-14 更新）</h2>
+    <h2 data-page-node-id="0kxrYPKNg34dATWQPhgzWp"><span class="no" data-page-node-id="BZocBctYqmLrNEzRK9zBRM">5</span>重要提醒（2026-12-17 更新）</h2>
     <div class="filters" id="rbar"></div>
     <ul data-page-node-id="JRSZ5HNy9XeEJerQKwftwM">
       <li data-page-node-id="As5R1O0QW9aYnMJoBXasAZ"><span class="tag t-gray" data-page-node-id="Nu2XCAows1CLURypBMg3er">劍鳴 K1 已截止</span> — <b data-page-node-id="ouJwI1PuzH6EdH6fB0e1wx">2026-09-09 已截止</b>，家長須馬上決定；PN 則 4 個月後才報（2027-01-06 至 13）。</li>
       <li data-page-node-id="iZgrv2ddU13mFFZzwdb6oK"><span class="tag t-gray" data-page-node-id="1CTLEICFVXTg9J9xxuNPVh">蘇浙 K1 已截止</span> — 2026-09-11 已截止（<b style="color:var(--red)">重要更正：蘇浙兩歲班 N1 報名日只有 2026-09-05 一天、已錯過</b>；官網 8/28 已公布申請須知，須親身到北角清華街 30 號遞交、不接受郵寄，面試 10 月下旬。建議致電 2578 0402 問候補。K1 亦已於 9/11 截止，2025-01 寶寶年齡不夠，須等 2028-29 K1）。</li>
-      <li data-page-node-id="nsXGFzFieaOCfv14sobig9"><span class="tag t-green" data-page-node-id="6WP4JbFWYGnbYx6KkB6O2p">11 所學校現正接受 N／PN 班報名</span> — 約克（全年滾動）、德萃（8/10 起滾動）、啟思（第一輪至 10/31）、維多利亞 VEO（9/14–12/14）、<b>迦南（官網已開放 27/28 PN）</b>、<b>靈糧堂秀德（9/4 起）、明慧太子、京斯敦、耀中、保良局蔡繼有、寶山</b>。<b>本週行動建議：迦南 PN <b style="color:var(--red)">10/19 截止（剩 5 天）</b> 為最迫切；10/17（六）迦南九龍塘金巴倫道分校最後一場開放日、同日德萃馬鞍山首輪面試；10/24（六）德萃紅磡首輪面試。</b></li>
-      <li data-page-node-id="MGDdgnX3QvvI4VdC5JGcgy"><span class="tag t-green" data-page-node-id="wxYQssdMAv181xY8o7pjLp">VEO 已開放（本週重點）</span> — 2026-09-14 10:00 起至 <b>12/14 17:00</b>；收 2024/9–2025/10 出生（8 校舍中 4 間只收到 2025/7，2025-01 寶寶兩組都符合）。面試 2027/1/8 或 1/9，二輪 1/18–1/29（有兄姊在讀可免二輪），<b>結果 2027/3/5</b>。每份申請 HK$40，最多填 6 個志願。</li>
+      <li data-page-node-id="nsXGFzFieaOCfv14sobig9"><span class="tag t-green">8 所學校現正接受 N／PN 班報名</span> — 約克（全年滾動）、德萃（2027-28 NOW OPEN 滾動）、靈糧堂秀德、明慧太子、京斯敦、耀中、保良局蔡繼有、寶山（全年／滾動）。<b style="color:var(--red)">本週最迫切：St. Catherine's 影片面試 1/10 17:00 死線（剩 24 天）；劍鳴 PN 1/6 09:00 開放（剩 20 天）；學之園 PN 1/4 09:00 開放。</b></li>
+      <li data-page-node-id="MGDdgnX3QvvI4VdC5JGcgy"><span class="tag t-red">VEO 已於 12/14 17:00 截止</span> — 官網申請頁明示 "Application closed"；已遞交者面試 2027/1/8 或 1/9，二輪 1/18–1/29（有兄姊在讀可免二輪），<b>結果 2027/3/5</b>。<b style="color:var(--red)">未趕上者本學年已無網申窗口</b>，可致電招生處問候補。</li>
       <li data-page-node-id="DQhP4HadGn10OTZEreZAMA"><span class="tag t-red">St. Catherine's 紅磡 PN 已截止</span> — <b>9/18 10:00 已開放，9/29 17:00 截止</b>，適齡 <b>2024/10/1–2025/8/31</b>（2025-01 寶寶符合），只接受網申、報名費 HK$40。九龍塘 K1 已截止、11/26 放榜。<b>提醒：窗口僅 11 天，已於 9/29 17:00 關閉；<b>11 月初留意「拍攝短片面試」電郵</b>，報名系統 admission.ekinder.com.hk/stcikghp。PN 學費約 HK$94,303／11 期。</b></li>
-      <li data-page-node-id="VSEtigW3DfjiQwyDTxg8Xi"><span class="tag t-amber" data-page-node-id="jF62JNaBhDOPzlX2QKyHVp">學之園 PN 12 月才公布報名期</span> — 官方明示 2027/28 PN 收 <b>2024/8/15–2025/12/31 出生</b>（2025-01 寶寶符合），報名期 <b>2026 年 12 月公布</b>，往年約 1/2–2/13 收表。<b>8 校舍開放日 2026-10-31（六）09:00–12:00 / 13:00–16:00、無需報名</b>，本週再登錄官網首頁確認無變動，建議先去摸底，建議先去摸底。注意：開學時未滿兩歲者不獲面試機會。</li>
+      <li data-page-node-id="VSEtigW3DfjiQwyDTxg8Xi"><span class="tag t-green">學之園 PN 已公布 1/4–2/12 報名</span> — <b style="color:var(--green)">本週 12/17 官網申請頁公布：2027-01-04 09:00 至 02-12 網上申請</b>；收 <b>2024/8/15–2025/8/13 出生</b>（2025-01 寶寶符合；<b style="color:var(--red)">上限較舊資料由 12/31 收緊至 8/13</b>）；面試 3/8 或 3/9、2/19 電郵通知；開學 2027-08-13。每人限選一間校舍。<b style="color:var(--red)">1/4 09:00 準時遞交，熱門校舍額滿快</b>。</li>
       <li data-page-node-id="6vsw0Cfc3un1Gm7q7YZOHb"><span class="tag t-amber" data-page-node-id="lWMxwihV4hkBco5aMBihyS">民生書院 PN 官網已定檔 2027/1/22–25</span> — 官網公布 27/28 Nursery 時間表：網上報名 <b>2027/1/22–25、每日 10:00–16:00（僅 4 天）</b>，適齡 <b>2024/11/1–2025/8/31</b>（2025-01 寶寶符合）。面試 3/6 或 3/13、結果 4/10、註冊 4/17。僅線上報名、<b>須 1 小時內完成填報</b>、只可用桌面電腦，報名費 HK$40 —— 建議 1 月前備妥出生證明 JPG（500KB–2MB）與證件相。</li>
       <li data-page-node-id="RGJhqweBNFmVAJvtkcbe2H"><span class="tag t-amber" data-page-node-id="A2jDGQSfDRzw9kXY6ZA0D5">根德園「沒有 N 班」</span> — 只收 K1 起，若目標是根德園，須改為直接備戰 K1（約每年 9–10 月報名）。</li>
       <li data-page-node-id="6ryyvkeYEvs0Q1LmNkBUWF"><span class="tag t-amber" data-page-node-id="dLV5nyREzCgOz5nAcR36Vo">崇真只設 K1（無 PN）</span> — 2027-28 K1 收生 2024/12/31 前出生、申請期 7/4–<b style="color:var(--red)">9/25（9/25 已截止）</b>，<b data-page-node-id="COaLH2tkrZkXYP3SYALa5O">2025-01 寶寶要等 2028-29 K1 才能報</b>。</li>
@@ -586,11 +617,11 @@
       <li data-page-node-id="jMapxbi1DB5Cq1qZ0eKiY5"><span class="tag t-amber" data-page-node-id="kFAcdgXRAYOxhNo8UC271j">聖保祿幼兒園 SPN 明年 3 月才報</span> — 2027-03-01 至 03-05（5 天窗口）；申請人須於 2027-09-30 前滿 2 歲、未滿 3 歲；每年新生不超過 54 人、有學額才安排面見；男寶無直升優勢。</li>
       <li data-page-node-id="fmbNSCDjBpfWJ3lWZl1ynB"><span class="tag t-gray" data-page-node-id="0Sg0McB1GtaVLrxU8ckIe9">聖保祿幼稚園 SPK（灣仔）</span> — 同集團姊妹校，K1 9/14–10/4 接受報名，與 SPN 行政獨立，<b data-page-node-id="uI50AVXlSt8ACF7TbzsDvk">男寶也可申</b>（非女校）；如心儀保祿體系又多一條通道。</li>
       <li data-page-node-id="FnxEL2bqk0Xp1VTIMAQ139">N 班不獲學券資助、全額自費；報名費普遍 HK$40，部分收註冊費。</li>
-      <li><b>本週（10/14–10/20）行動清單</b> —— ① <b style="color:var(--red)">迦南 PN 10/19（一）17:00 截止 —— 只剩 5 天，未有遞交者這兩天定必完成</b>（7 間設 PN 分校：九龍塘總校／窩打老道／麗港城／小西灣／黃埔／海濱／富榮）；② <b>10/17（六）迦南九龍塘金巴倫道分校開放日（須網上登記）</b>　撞期：<b>德萃首輪面試 10/17（六）馬鞍山校區</b> —— 須二選一或分頭行動；③ <b>10/24（六）德萃紅磡校舍首輪面試</b>；遲交者官網明言改排 <b>12 月初</b> 面試；④ <b>學之園 K1 10/16 截止</b>（不適用 2025-01 寶寶，僅作時間線參考）、<b>PN 報名期仍要等 12 月公布</b>；⑤ <b>啟思 PN 面試本月進行中、第一輪 10/31 截止</b>（11/1 起第二輪）；⑥ <b>VEO PN 網上遞交</b>（最遲 12/14 17:00，最多選 6 個校舍志願）；⑦ <b>10/31（六）學之園 8 校舍開放日</b>（09:00–12:00 / 13:00–16:00、無需報名），先去摸底。</li>
+      <li><b>本週（12/17–12/23）行動清單</b> —— ① <b style="color:var(--red)">St. Catherine's 紅磡 PN 影片面試：1/2 10:00 起上載、1/10（日）17:00 截止</b>（剩 24 天），先拍好親子互動／戶外運動／玩具遊戲三段片段；② <b style="color:var(--red)">學之園 PN 1/4（一）09:00 開放、2/12 截止</b>，先揀定 1 間校舍（限選一間），2025-01 寶寶符合新上限 2025/8/13；③ <b>劍鳴 PN 1/6（三）09:00–1/13（三）17:00</b>（剩 20 天），官網 PDF 已核實；④ <b>民生 PN 1/22–25 每日 10:00–16:00（僅 4 天、1 小時內填完）</b>，本月底前備妥出生證明 JPG 與證件相；⑤ <b>VEO PN 已於 12/14 截止</b>，已交者等 1/8–9 面試、3/5 放榜；⑥ <b>迦南 PN 二手截止日 10/19 已過但官網仍顯示 now open</b>，未交者即日網申並致電確認；⑦ <b>SPN N1 3/1–3/5</b>（聖保羅女龍，男寶無直升優勢）。</li>
       <li data-page-node-id="edb-k1-1002"><span class="tag t-gray">參考</span> <b>教育局 2027/28 K1 收生時間線（2025-01 寶寶不適用，供日後對表）</b> —— 電子「幼稚園入學註冊證」2026 年 9–11 月申請、幼稚園 11 月起面試、<b>12/11 前公布 K1 結果</b>、<b>2027/1/7–9 統一註冊</b>、1 月底公布學位空缺。2025-01 寶寶須等 2028/29 學年 K1，現階段只需專注 N／PN 班。</li>
-      <li data-page-node-id="cannan-17d-1002"><span class="tag t-red">行動</span> <b style="color:var(--red)">迦南 PN 剩 5 天（10/19 17:00 截止）</b> —— 官網覆核 27/28 PN 已在九龍塘、窩打老道、麗港城、小西灣、黃埔、海濱、富榮等分校開放，出生須 2025-12-31 或之前（2025-01 寶寶符合），HK$40 只收網申、全部安排面見。截止日仍屬二手彙整（官網未列），<b style="color:var(--red)">當作 10/19 前完成最穩</b>。設 PN 分校 7 間：九龍塘總校、窩打老道、麗港城、小西灣、黃埔、海濱、富榮。後續：10/23 前電郵通知面試日 → 11 月上旬面試 → 11/23–27 電郵放榜 → 2027/1/7–9 註冊（註冊費 半日 HK$970／全日 HK$1,570）。開放日須網上登記：<b>九龍塘 10/17（六）最後一場</b>（10/3 場次已舉行）。（<a href="https://www.cannan.edu.hk/admission" target="_blank" rel="noopener">網上申請</a> · <a href="https://cannan.ievent.hk/formStandard/start/3041?reset=1&amp;group=&amp;lang=en" target="_blank" rel="noopener">開放日登記</a>）</li>
+      <li data-page-node-id="cannan-17d-1002"><span class="tag t-amber">注意</span> <b>迦南 PN：二手截止日 10/19 已過，但官網 12/17 仍顯示 "now open"</b> — 官網各分校頁仍寫 "The preliminary record for 2027/28 PN admission is now open"、列明 Apply 連結，出生須 2025-12-31 或之前（2025-01 寶寶符合），HK$40 只收網申、全部安排面見。<b style="color:var(--red)">截止日僅屬二手（gostudy），官網未列；若尚未遞交，立即網申並致電校方確認是否仍收表</b>。設 PN 分校 7 間：九龍塘總校、窩打老道、麗港城、小西灣、黃埔、海濱、富榮。後續：面試通知 → 11 月上旬面試 → 11/23–27 放榜 → 2027/1/7–9 註冊（註冊費 半日 HK$970／全日 HK$1,570）。（<a href="https://www.cannan.edu.hk/admission" target="_blank" rel="noopener">網上申請</a>）</li>
       <li data-page-node-id="sh-interview-1002"><span class="tag t-green">行動</span> <b>德萃 St. Hilary's 首輪面試日期已確認</b> —— <b>10/17（六）馬鞍山校區</b> 或 <b>10/24（六）紅磡校區</b>；9/30 前提交者已於 10 月初收到面試邀請。<b>10/3（六）紅磡校舍開放日已舉行</b>（錯過者可於 10/17、10/24 面試日當天實地觀察）。滾動收表，未交者仍可補交 —— 官網明示遲交申請者<b>面試邀請改於 2026 年 12 月初發出</b>，愈早交愈早排面試。（<a href="https://kindergarten.sthilarys.edu.hk/?page_id=943" target="_blank" rel="noopener">幼稚園部收生頁</a>）</li>
-      <li data-page-node-id="keenmind-pdf-1007"><span class="tag t-green">已核實</span> <b>劍鳴 PN（N1）官網 PDF 已確認</b> —— 2027/28 N1 申請期 <b>2027-01-06（三）09:00 至 2027-01-13（三）17:00</b>，接見月份 <b>2027 年 3 月</b>，開課 <b>2027-09-01</b>，須 2025-08-31 或之前出生（<b style="color:var(--green)">2025-01 寶寶符合</b>）。<b style="color:var(--green)">本週 2026-10-14 再次下載官網 PDF 原文核對，內容與上周一致</b>。K1 已於 9/9 截止。（<a href="http://www.keenmind.com.hk/site/images/files/WebsiteN1Application2027-2028-CHIENG.pdf" target="_blank" rel="noopener">官網 N1 申請須知 PDF</a>）</li>
+      <li data-page-node-id="keenmind-pdf-1007"><span class="tag t-green">已核實</span> <b>劍鳴 PN（N1）官網 PDF 已確認</b> —— 2027/28 N1 申請期 <b>2027-01-06（三）09:00 至 2027-01-13（三）17:00</b>，接見月份 <b>2027 年 3 月</b>，開課 <b>2027-09-01</b>，須 2025-08-31 或之前出生（<b style="color:var(--green)">2025-01 寶寶符合</b>）。<b style="color:var(--green)">本週 12/17 官網申請頁再核實，PDF 連結不變（10/14 曾下載原文核對）</b>。K1 已於 9/9 截止。（<a href="http://www.keenmind.com.hk/site/images/files/WebsiteN1Application2027-2028-CHIENG.pdf" target="_blank" rel="noopener">官網 N1 申請須知 PDF</a>）</li>
       <li data-page-node-id="kentville-closed-1007"><span class="tag t-red">⚠️ 停辦</span> <b>九龍塘根德園 Kentville 已於 2026-06-30 停辦</b> —— 官網已公告、全校不再收生。本表保留作存檔，<b>請從目標清單剔除</b>，勿再排入 K1 備戰；同區可改攻劍鳴、金巴倫迦南、St. Catherine's 九龍塘。</li>
       <li data-page-node-id="kcs-miss-0930"><span class="tag t-red">已錯過</span> <b>蘇浙 KCS 兩歲班 N1 只收 9/5 一天</b> —— 官網 2026-08-28 公告：<b>2026-09-05（六）09:00–12:00</b> 親臨北角清華街 30 號學校禮堂遞交、HK$40 現金、不接受郵寄；面試通知 10 月中、面試 10 月下旬。2025-01 寶寶適齡但已錯過，<b>立即致電 2578 0402</b> 問候補／下輪安排。（<a href="https://www.kcs.edu.hk/nursery/pdf/2026-2027/%E6%96%B0%E7%94%9F%E5%A0%B1%E5%90%8D%E9%80%9A%E7%9F%A5.pdf" target="_blank" rel="noopener">N1 申請須知 PDF</a>）</li>
       <li><span class="tag t-amber">民生 27/28 時間表已出，先備文件</span> — 官網已公布：報名 2027/1/22–25、面試 3/6 或 3/13、結果 4/10。<b>須 1 小時內完成填報、只可用桌面電腦</b>，建議現在先備好出生證明 JPG 與 40×50mm 證件相。</li>
@@ -803,6 +834,89 @@
     applyR();
   }
 })();
+
+/* ══════ 死線倒數（2026-10-02 新增） ══════ */
+(function(){
+  var box = document.getElementById('dlbox');
+  var note = document.getElementById('dlnote');
+  if(!box) return;
+  var tbl = document.querySelectorAll('table')[1];
+  if(!tbl) return;
+  var rows = Array.prototype.slice.call(tbl.querySelectorAll('tbody tr'));
+
+  var today = new Date(); today.setHours(0,0,0,0);
+  function dnum(d){ var t = new Date(d + 'T00:00:00'); return Math.round((t - today) / 86400000); }
+  function fmt(d){ var p = d.split('-'); return (+p[1]) + '/' + (+p[2]); }
+  function cls(n){
+    if(n < 0) return 'd-past';
+    if(n <= 7) return 'd-urg';
+    if(n <= 21) return 'd-soon';
+    return '';
+  }
+
+  var items = [];
+  rows.forEach(function(tr){
+    var nm = tr.getAttribute('data-key') ||
+             (tr.querySelector('.school') || tr.children[0]).textContent.trim();
+    function push(d, label, kind){
+      if(!d) return;
+      var n = dnum(d);
+      if(n < -2 || n > 60) return;              /* 只看未來 60 天 + 剛過 2 天內 */
+      items.push({ n: nm, d: d, label: label, kind: kind, days: n });
+    }
+    push(tr.getAttribute('data-dl'),   '報名截止', 'dl');
+    push(tr.getAttribute('data-open'),  '開放報名', 'op');
+    (tr.getAttribute('data-events') || '').split(',').forEach(function(e){
+      if(!e) return;
+      var q = e.split(':');
+      push(q[0], q[1] || '活動', 'ev');
+    });
+  });
+  items.sort(function(a,b){ return a.days - b.days; });
+
+  /* 表二每行的「剩 N 天」徽章 */
+  rows.forEach(function(tr){
+    var dl = tr.getAttribute('data-dl');
+    if(!dl) return;
+    var n = dnum(dl);
+    var cell = tr.children[1];
+    if(!cell) return;
+    var old = cell.querySelector('.dlbadge'); if(old) old.remove();
+    var b = document.createElement('span');
+    b.className = 'dlbadge' + (n < 0 ? '' : n <= 7 ? ' b-urg' : n <= 21 ? ' b-soon' : '');
+    b.textContent = n < 0 ? ('已截止 ' + (-n) + ' 天') : n === 0 ? '今天截止' : ('剩 ' + n + ' 天');
+    cell.appendChild(b);
+  });
+
+  if(!items.length){
+    box.innerHTML = '<div class="dlempty">未來 60 天沒有報名截止／開放日。'
+                  + '有截止日的學校，每週更新時會自動計入。</div>';
+    note.textContent = '';
+    return;
+  }
+
+  var html = '';
+  items.forEach(function(x){
+    var c = x.kind === 'dl' ? cls(x.days) : (x.days < 0 ? 'd-past' : x.days <= 7 ? 'd-soon' : '');
+    var dayTxt = x.days < 0 ? ('過了 ' + (-x.days) + ' 天') : x.days === 0 ? '今天' : (x.days + ' 天');
+    html += '<div class="dlrow ' + c + '">'
+          +   '<div class="dlday">' + dayTxt + '<small>' + fmt(x.d) + '</small></div>'
+          +   '<div class="dlbody"><b>' + x.n + '</b><br><span>' + x.label + '</span></div>'
+          +   '<div class="dltag">' + (x.kind === 'dl' ? '截止' : x.kind === 'op' ? '開放' : '活動') + '</div>'
+          + '</div>';
+  });
+  box.innerHTML = html;
+
+  var urg = items.filter(function(x){ return x.kind === 'dl' && x.days >= 0 && x.days <= 7; });
+  var soon = items.filter(function(x){ return x.kind === 'dl' && x.days > 7 && x.days <= 21; });
+  var msg = '未來 60 天共 ' + items.length + ' 個節點';
+  if(urg.length) msg += '；<b style="color:var(--red)">' + urg.length + ' 個 7 天內截止</b>';
+  if(soon.length) msg += '；' + soon.length + ' 個 21 天內截止';
+  msg += '。全年滾動收生（約克、京斯敦、耀中、保良局蔡繼有、明慧太子、寶山、靈糧堂秀德）無截止日，隨時可交。';
+  note.innerHTML = msg;
+})();
+
+
 
 /* ══════ 死線倒數（2026-10-02 新增） ══════ */
 (function(){
